@@ -1,0 +1,17 @@
+{
+  "name": "highway-empire-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone playable browser demo for an India highway territory capture game.",
+  "scripts": {
+    "start": "python -m http.server 5177"
+  },
+  "keywords": [
+    "game",
+    "canvas",
+    "india",
+    "highway",
+    "territory-capture"
+  ],
+  "license": "UNLICENSED"
+}
